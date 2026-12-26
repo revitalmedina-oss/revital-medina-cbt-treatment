@@ -186,16 +186,16 @@
     }
 
     .hero-subtitle {
-      font-size: 20px;
+      font-size: 19px;
       font-weight: 400;
       color: var(--sage);
-      margin-bottom: 22px;
-      line-height: 1.55;
+      margin-bottom: 24px;
+      line-height: 1.6;
       max-width: 560px;
     }
 
     .hero-lead {
-      font-size: 18.5px;
+      font-size: 18px;
       font-weight: 400;
       color: var(--text-primary);
       max-width: 540px;
@@ -206,29 +206,25 @@
     .hero-list {
       list-style: none;
       display: flex;
-      flex-direction: column;
-      gap: 8px;
-      margin-bottom: 32px;
+      flex-wrap: wrap;
+      justify-content: flex-start;
+      gap: 10px;
+      margin-bottom: 34px;
+      max-width: 540px;
     }
 
     .hero-list li {
-      position: relative;
-      padding-right: 20px;
-      font-size: 18px;
-      font-weight: 300;
-      color: var(--text-secondary);
-      line-height: 1.6;
-    }
-
-    .hero-list li::before {
-      content: "";
-      position: absolute;
-      right: 0;
-      top: 11px;
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background-color: var(--sand);
+      display: inline-flex;
+      align-items: center;
+      padding: 7px 18px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.82);
+      border: 1px solid rgba(77, 104, 93, 0.16);
+      color: var(--sage);
+      font-size: 16.5px;
+      font-weight: 500;
+      line-height: 1.4;
+      box-shadow: 0 4px 12px rgba(43, 48, 45, 0.03);
     }
 
     .hero-actions {
@@ -790,25 +786,24 @@
       }
 
       .hero-content {
-        padding: 12px 0 48px;
-        text-align: center;
+        padding: 18px 0 48px;
+        text-align: right;
       }
 
       .hero-subtitle,
       .hero-lead {
-        margin-left: auto;
-        margin-right: auto;
+        margin-left: 0;
+        margin-right: 0;
       }
 
       .hero-list {
-        display: inline-flex;
-        text-align: right;
-        margin-left: auto;
-        margin-right: auto;
+        justify-content: flex-start;
+        margin-left: 0;
+        margin-right: 0;
       }
 
       .hero-actions {
-        justify-content: center;
+        justify-content: flex-start;
       }
 
       h1 {
