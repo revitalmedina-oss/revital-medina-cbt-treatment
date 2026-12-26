@@ -186,20 +186,49 @@
     }
 
     .hero-subtitle {
-      font-size: 21px;
+      font-size: 20px;
       font-weight: 400;
       color: var(--sage);
       margin-bottom: 22px;
-      line-height: 1.45;
+      line-height: 1.55;
+      max-width: 560px;
     }
 
     .hero-lead {
+      font-size: 18.5px;
+      font-weight: 400;
+      color: var(--text-primary);
+      max-width: 540px;
+      margin-bottom: 14px;
+      line-height: 1.7;
+    }
+
+    .hero-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 32px;
+    }
+
+    .hero-list li {
+      position: relative;
+      padding-right: 20px;
       font-size: 18px;
       font-weight: 300;
       color: var(--text-secondary);
-      max-width: 540px;
-      margin-bottom: 32px;
-      line-height: 1.82;
+      line-height: 1.6;
+    }
+
+    .hero-list li::before {
+      content: "";
+      position: absolute;
+      right: 0;
+      top: 11px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--sand);
     }
 
     .hero-actions {
@@ -765,7 +794,15 @@
         text-align: center;
       }
 
+      .hero-subtitle,
       .hero-lead {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-list {
+        display: inline-flex;
+        text-align: right;
         margin-left: auto;
         margin-right: auto;
       }
@@ -879,11 +916,15 @@
         <div class="hero-content">
           <span class="hero-eyebrow">קריית אונו ואונליין מכל הארץ</span>
           <h1>רויטל מדינה</h1>
-          <p class="hero-subtitle">מטפלת CBT – טיפול קוגניטיבי-התנהגותי</p>
+          <p class="hero-subtitle">אחות מוסמכת – מומחית בגריאטריה – מטפלת CBT טיפול קוגניטיבי-התנהגותי</p>
 
-          <p class="hero-lead">
-            מרחב טיפולי שקט, קשוב ומעשי להתמודדות עם חרדה, משברי חיים, הפרעות שינה ודיכאון — בגישה מבוססת-מחקר המותאמת למבוגרים בכל גיל ולבני הגיל השלישי.
-          </p>
+          <p class="hero-lead">מרחב טיפולי שקט, קשוב ומעשי להתמודדות עם:</p>
+          <ul class="hero-list">
+            <li>חרדה</li>
+            <li>משברי החיים</li>
+            <li>דיכאון</li>
+            <li>הפרעה בשינה</li>
+          </ul>
 
           <div class="hero-actions">
             <a
