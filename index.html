@@ -195,7 +195,7 @@
     }
 
     .hero-lead {
-      font-size: 18px;
+      font-size: 18.5px;
       font-weight: 400;
       color: var(--text-primary);
       max-width: 540px;
@@ -206,25 +206,27 @@
     .hero-list {
       list-style: none;
       display: flex;
-      flex-wrap: wrap;
-      justify-content: flex-start;
+      flex-direction: column;
       gap: 10px;
       margin-bottom: 34px;
+      padding-right: 18px;
+      border-right: 2.5px solid rgba(180, 149, 114, 0.55);
       max-width: 540px;
+      text-align: right;
     }
 
     .hero-list li {
-      display: inline-flex;
-      align-items: center;
-      padding: 7px 18px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.82);
-      border: 1px solid rgba(77, 104, 93, 0.16);
-      color: var(--sage);
-      font-size: 16.5px;
+      font-size: 17px;
+      font-weight: 300;
+      color: var(--text-secondary);
+      line-height: 1.55;
+    }
+
+    .hero-list strong {
+      font-family: 'Frank Ruhl Libre', serif;
+      font-size: 19px;
       font-weight: 500;
-      line-height: 1.4;
-      box-shadow: 0 4px 12px rgba(43, 48, 45, 0.03);
+      color: var(--sage);
     }
 
     .hero-actions {
@@ -360,70 +362,60 @@
       line-height: 1.8;
     }
 
-    /* ===== תחומי הטיפול ===== */
+    /* ===== תחומי הטיפול — עיצוב חם ואנושי ===== */
     .topics-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 22px;
-      margin-bottom: 36px;
+      gap: 24px;
+      margin-bottom: 40px;
     }
 
     .topic-card {
-      background: var(--surface-white);
-      border-radius: var(--radius-lg);
-      padding: 28px 30px;
-      box-shadow: var(--shadow-gentle);
-      border: 1px solid rgba(77, 104, 93, 0.07);
-      transition: transform 0.22s ease, box-shadow 0.22s ease;
+      background: linear-gradient(155deg, #FDFBF7 0%, #F7F0E7 100%);
+      border-radius: 22px 8px 22px 22px;
+      padding: 30px 32px;
+      border: 1px solid rgba(180, 149, 114, 0.22);
+      border-right: 3.5px solid rgba(180, 149, 114, 0.65);
+      box-shadow: 0 10px 28px rgba(84, 66, 46, 0.045);
+      transition: transform 0.24s ease, box-shadow 0.24s ease;
+      text-align: right;
     }
 
     .topic-card:hover {
       transform: translateY(-2px);
-      box-shadow: 0 16px 38px rgba(43, 48, 45, 0.065);
-    }
-
-    .topic-top {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      margin-bottom: 10px;
-    }
-
-    .topic-icon {
-      width: 40px;
-      height: 40px;
-      border-radius: 50%;
-      background: var(--bg-mist);
-      color: var(--sage);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-
-    .topic-icon svg {
-      width: 19px;
-      height: 19px;
+      box-shadow: 0 16px 36px rgba(84, 66, 46, 0.075);
     }
 
     .topic-card h3 {
       font-family: 'Frank Ruhl Libre', serif;
-      font-size: 21px;
+      font-size: 24px;
       font-weight: 400;
-      color: var(--text-primary);
+      color: var(--sage);
+      margin-bottom: 8px;
+      line-height: 1.3;
     }
 
-    .topic-card p {
-      font-size: 16px;
+    .topic-feeling {
+      font-family: 'Frank Ruhl Libre', serif;
+      font-size: 17.5px;
+      font-weight: 400;
+      color: #8A7158;
+      margin-bottom: 12px;
+      line-height: 1.55;
+    }
+
+    .topic-card p.topic-body {
+      font-size: 16.5px;
       font-weight: 300;
       color: var(--text-secondary);
-      line-height: 1.72;
+      line-height: 1.78;
     }
 
     /* למי הטיפול מתאים */
     .audience-band {
-      background: var(--bg-mist);
-      border-radius: var(--radius-lg);
+      background: linear-gradient(135deg, #F5EFE6 0%, #EFF3EE 100%);
+      border: 1px solid rgba(180, 149, 114, 0.2);
+      border-radius: 22px;
       padding: 34px 36px;
     }
 
@@ -915,10 +907,10 @@
 
           <p class="hero-lead">מרחב טיפולי שקט, קשוב ומעשי להתמודדות עם:</p>
           <ul class="hero-list">
-            <li>חרדה</li>
-            <li>משברי החיים</li>
-            <li>דיכאון</li>
-            <li>הפרעה בשינה</li>
+            <li><strong>חרדה</strong> — כשהמחשבות לא עוצרות והגוף מחפש שקט</li>
+            <li><strong>משברי החיים</strong> — ברגעי שינוי, אובדן והתמודדות עם גיל הזקנה</li>
+            <li><strong>דיכאון</strong> — כשהאנרגיה נחלשת והיומיום מרגיש כבד</li>
+            <li><strong>הפרעה בשינה</strong> — כשהלילות ארוכים והשינה לא מצליחה להרגיע</li>
           </ul>
 
           <div class="hero-actions">
@@ -962,68 +954,42 @@
       <div class="container">
         <div class="section-header">
           <p class="section-eyebrow">תחומי הטיפול</p>
-          <h2 id="topics-heading">באילו מצבים טיפול CBT יכול לסייע?</h2>
+          <h2 id="topics-heading">באילו התמודדויות אני מלווה?</h2>
           <p class="section-lead">
-            טיפול קוגניטיבי-התנהגותי (CBT) הוא גישה מבוססת-מחקר, ברורה וממוקדת, המסייעת להבין דפוסי חשיבה והתנהגות שמכבידים על היומיום ולבנות בהדרגה כלים מעשיים לשקט פנימי, ליציבות ולתחושת שליטה.
+            כל תקופה מאתגרת בחיים פוגשת אותנו אחרת. בטיפול CBT בגישה חמה, רגישה ומכבדת, אנחנו עוצרים יחד להקשיב למה שקורה בפנים — ובונים בהדרגה כלים פשוטים ומעשיים שמחזירים שקט, יציבות ותחושת בית בתוך היומיום.
           </p>
         </div>
 
         <div class="topics-grid">
           <article class="topic-card">
-            <div class="topic-top">
-              <div class="topic-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="12" cy="12" r="9"/>
-                  <path d="M8.5 14.5s1.4 1.6 3.5 1.6 3.5-1.6 3.5-1.6"/>
-                  <path d="M9.5 9.5h.01M14.5 9.5h.01"/>
-                </svg>
-              </div>
-              <h3>חרדה ודאגנות מתמשכת</h3>
-            </div>
-            <p>
-              מחשבות טורדניות, מתח גופני ורגשי מתמשך, התקפי חרדה, הימנעויות ותחושת חוסר שקט המלווה את שגרת היומיום.
+            <h3>חרדה ודאגנות מתמשכת</h3>
+            <p class="topic-feeling">״כשהראש לא מפסיק לרוץ והגוף דרוך גם כשאין סכנה...״</p>
+            <p class="topic-body">
+              נלמד יחד לזהות בעדינות את מעגל הדאגה, להרגיע את המתח בגוף ובמחשבות, ולהחזיר לשגרה תחושת ביטחון, נשימה ושקט פנימי.
             </p>
           </article>
 
           <article class="topic-card">
-            <div class="topic-top">
-              <div class="topic-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 3v3M12 18v3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M3 12h3M18 12h3M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/>
-                </svg>
-              </div>
-              <h3>משברים ושינויי חיים</h3>
-            </div>
-            <p>
-              שינוי והתמודדות עם משבר גיל הזקנה, שינוי במצב הבריאותי, אובדן, פרישה, מעברים משפחתיים ותקופות של עומס ושינוי משמעותי בחיים.
+            <h3>משברים ושינויי חיים</h3>
+            <p class="topic-feeling">״כשהחיים משתנים — וצריך למצוא מחדש קרקע יציבה...״</p>
+            <p class="topic-body">
+              ליווי קשוב ורגיש בשינוי והתמודדות עם משבר גיל הזקנה, שינוי במצב הבריאותי, אובדן, פרישה ומעברים משמעותיים — בקצב שמכבד את מי שאתם.
             </p>
           </article>
 
           <article class="topic-card">
-            <div class="topic-top">
-              <div class="topic-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M20.5 13A8.5 8.5 0 1 1 11 3.5 6.8 6.8 0 0 0 20.5 13z"/>
-                </svg>
-              </div>
-              <h3>הפרעות שינה</h3>
-            </div>
-            <p>
-              קושי להירדם, יקיצות במהלך הלילה, עייפות מצטברת ודאגות סביב השינה — בעבודה ממוקדת להחזרת שינה שקטה ואיכותית.
+            <h3>הפרעה בשינה</h3>
+            <p class="topic-feeling">״כשהלילה הופך לשעות של ערות, מחשבות ועייפות שמלווה את הבוקר...״</p>
+            <p class="topic-body">
+              נעבוד בעדינות ובצורה ממוקדת על הרגלי השינה והמחשבות שמחזיקות אתכם ערים, כדי לאפשר לשינה לחזור להיות רגועה, רציפה ומרפאה.
             </p>
           </article>
 
           <article class="topic-card">
-            <div class="topic-top">
-              <div class="topic-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 20c4.5-2.6 7-6.2 7-10.3A4.7 4.7 0 0 0 12 6a4.7 4.7 0 0 0-7 3.7C5 13.8 7.5 17.4 12 20z"/>
-                </svg>
-              </div>
-              <h3>דיכאון וירידה במצב הרוח</h3>
-            </div>
-            <p>
-              עייפות נפשית, ירידה באנרגיה ובהנאה, תחושת בדידות או קושי להניע את היומיום ולחזור למשמעות ולחיוניות.
+            <h3>דיכאון וירידה במצב הרוח</h3>
+            <p class="topic-feeling">״כשהשמחה מתרחקת, האנרגיה נחלשת וכל צעד מרגיש כבד...״</p>
+            <p class="topic-body">
+              בלי שיפוטיות ובצעדים קטנים ואפשריים, נבנה יחד מחדש תנועה, משמעות, חמלה עצמית ותחושת חיוניות ביומיום.
             </p>
           </article>
         </div>
