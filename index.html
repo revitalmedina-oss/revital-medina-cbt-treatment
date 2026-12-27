@@ -13,30 +13,33 @@
   <meta property="og:description" content="מרחב טיפולי שקט ומעשי להתמודדות עם חרדה, משברי חיים, הפרעות שינה ודיכאון. מפגשים בקריית אונו ואונליין מכל הארץ." />
   <meta property="og:image" content="https://revital-medina-cbt-treatment.vercel.app/portrait.jpg" />
   <meta property="og:locale" content="he_IL" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%234D685D'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FBF9F6' font-family='serif' font-size='25'%3E%D7%A8.%D7%9E%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='20' fill='%23A96E58'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FCF7F1' font-family='serif' font-size='25'%3E%D7%A8.%D7%9E%3C/text%3E%3C/svg%3E" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600&family=Rubik:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;500;600&family=Noto+Serif+Hebrew:wght@300;400;500&display=swap" rel="stylesheet" />
 
   <style>
     :root {
-      --bg-ivory: #FBF9F6;
-      --bg-linen: #F4F1EC;
-      --bg-mist: #EDF2EE;
-      --bg-hero-photo: #DAD7DF;
-      --surface-white: #FFFFFF;
-      --text-primary: #2B302D;
-      --text-secondary: #58605C;
-      --text-muted: #7B827E;
-      --sage: #4D685D;
-      --sage-hover: #3E564C;
-      --sage-soft: rgba(77, 104, 93, 0.09);
-      --sand: #9C8971;
-      --hairline: rgba(77, 104, 93, 0.12);
-      --shadow-gentle: 0 12px 34px rgba(43, 48, 45, 0.045);
-      --radius-lg: 20px;
-      --radius-md: 14px;
+      --bg-cream: #FCF7F1;
+      --bg-almond: #F5ECE1;
+      --bg-blush: #F7EAE0;
+      --bg-card: #FFFDF9;
+      --text-primary: #3D3129;
+      --text-secondary: #6A594E;
+      --text-muted: #8E7B6E;
+      --clay: #A96E58;
+      --clay-deep: #905A45;
+      --clay-soft: rgba(169, 110, 88, 0.11);
+      --honey: #C69E7A;
+      --olive: #6B785F;
+      --olive-soft: rgba(107, 120, 95, 0.1);
+      --hairline: rgba(169, 110, 88, 0.16);
+      --shadow-warm: 0 14px 38px rgba(120, 82, 58, 0.065);
+      --shadow-hover: 0 20px 46px rgba(120, 82, 58, 0.1);
+      --radius-xl: 28px;
+      --radius-lg: 22px;
+      --radius-md: 16px;
       --container-max: 1080px;
     }
 
@@ -51,12 +54,12 @@
     }
 
     body {
-      font-family: 'Heebo', sans-serif;
+      font-family: 'Assistant', sans-serif;
       font-weight: 400;
-      font-size: 17px;
-      line-height: 1.78;
+      font-size: 17.5px;
+      line-height: 1.8;
       color: var(--text-primary);
-      background-color: var(--bg-ivory);
+      background-color: var(--bg-cream);
       -webkit-font-smoothing: antialiased;
       overflow-x: hidden;
     }
@@ -68,12 +71,12 @@
       padding: 0 28px;
     }
 
-    /* ===== ניווט עליון עדין ===== */
+    /* ===== ניווט עליון חם ורך ===== */
     .site-header {
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(251, 249, 246, 0.88);
+      background: rgba(252, 247, 241, 0.9);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--hairline);
@@ -84,7 +87,7 @@
       align-items: center;
       justify-content: space-between;
       gap: 20px;
-      height: 70px;
+      height: 74px;
     }
 
     .brand {
@@ -96,112 +99,128 @@
     }
 
     .brand-name {
-      font-family: 'Rubik', sans-serif;
+      font-family: 'Noto Serif Hebrew', serif;
       font-size: 22px;
       font-weight: 400;
-      letter-spacing: 0.2px;
+      color: var(--text-primary);
     }
 
     .brand-role {
-      font-size: 14px;
+      font-size: 14.5px;
       font-weight: 400;
-      color: var(--sage);
+      color: var(--clay);
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 26px;
+      gap: 28px;
       list-style: none;
     }
 
     .nav-links a {
       text-decoration: none;
-      font-size: 15.5px;
+      font-size: 16px;
       color: var(--text-secondary);
       transition: color 0.2s ease;
     }
 
     .nav-links a:hover {
-      color: var(--sage);
+      color: var(--clay);
     }
 
     .header-cta {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 8px 18px;
+      padding: 9px 20px;
       border-radius: 999px;
-      background: var(--sage-soft);
-      color: var(--sage);
+      background: var(--clay-soft);
+      color: var(--clay-deep);
       text-decoration: none;
-      font-size: 15px;
+      font-size: 15.5px;
       font-weight: 500;
-      transition: background-color 0.2s ease, color 0.2s ease;
+      transition: background-color 0.22s ease, color 0.22s ease;
     }
 
     .header-cta:hover {
-      background: var(--sage);
-      color: #FFFFFF;
+      background: var(--clay);
+      color: #FFFDF9;
     }
 
-    /* ===== חלק פתיחה — תמונה בצד ללא מסגרת ===== */
+    /* ===== חלק פתיחה — שטוף אור, חם ורך עם תמונה בצד ללא מסגרת ===== */
     .hero-section {
       position: relative;
-      background: linear-gradient(108deg, #DAD7DF 0%, #E7E4E7 36%, #F5F2EE 58%, #FBF9F6 100%);
-      border-bottom: 1px solid var(--hairline);
+      background:
+        radial-gradient(circle at 86% 18%, rgba(244, 214, 192, 0.55) 0%, transparent 48%),
+        radial-gradient(circle at 18% 82%, rgba(235, 223, 206, 0.65) 0%, transparent 50%),
+        linear-gradient(125deg, #FBF4EB 0%, #F7EDE2 52%, #FCF7F1 100%);
       overflow: hidden;
+    }
+
+    /* עיטור בוטני עדין ושקט ברקע */
+    .hero-botanical {
+      position: absolute;
+      top: -12px;
+      right: -18px;
+      width: 260px;
+      height: 260px;
+      color: var(--honey);
+      opacity: 0.22;
+      pointer-events: none;
+      z-index: 1;
     }
 
     .hero-grid {
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
+      grid-template-columns: 1.12fr 0.88fr;
       align-items: center;
-      min-height: 560px;
-      gap: 24px;
-    }
-
-    .hero-content {
-      padding: 64px 0 68px 16px;
+      min-height: 590px;
+      gap: 28px;
       position: relative;
       z-index: 2;
     }
 
+    .hero-content {
+      padding: 66px 0 72px 12px;
+      text-align: right;
+    }
+
     .hero-eyebrow {
-      display: inline-block;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
       font-size: 14.5px;
       font-weight: 500;
-      color: var(--sand);
-      letter-spacing: 0.5px;
+      color: var(--clay);
+      letter-spacing: 0.4px;
       margin-bottom: 14px;
     }
 
+    .hero-eyebrow::before {
+      content: "";
+      width: 22px;
+      height: 1.5px;
+      background: var(--honey);
+      display: inline-block;
+    }
+
     h1 {
-      font-family: 'Rubik', sans-serif;
-      font-size: 46px;
+      font-family: 'Noto Serif Hebrew', serif;
+      font-size: 50px;
       font-weight: 400;
       line-height: 1.18;
       color: var(--text-primary);
       margin-bottom: 10px;
-      letter-spacing: -0.3px;
     }
 
     .hero-subtitle {
-      font-size: 19px;
+      font-size: 19.5px;
       font-weight: 400;
-      color: var(--sage);
-      margin-bottom: 24px;
+      color: var(--clay-deep);
+      margin-bottom: 26px;
       line-height: 1.6;
       max-width: 560px;
-    }
-
-    .section-motto {
-      font-family: 'Rubik', sans-serif;
-      font-size: 21px;
-      font-weight: 400;
-      color: var(--sage);
-      margin-top: 16px;
-      line-height: 1.6;
     }
 
     .hero-lead {
@@ -217,20 +236,20 @@
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 6px;
-      margin-bottom: 34px;
-      padding-right: 18px;
-      border-right: 2.5px solid rgba(180, 149, 114, 0.55);
+      gap: 7px;
+      margin-bottom: 36px;
+      padding-right: 20px;
+      border-right: 2.5px solid rgba(198, 158, 122, 0.7);
       max-width: 540px;
       text-align: right;
     }
 
     .hero-list li {
-      font-family: 'Rubik', sans-serif;
-      font-size: 20.5px;
+      font-family: 'Noto Serif Hebrew', serif;
+      font-size: 20px;
       font-weight: 400;
-      color: var(--sage);
-      line-height: 1.5;
+      color: var(--olive);
+      line-height: 1.55;
     }
 
     .hero-actions {
@@ -240,26 +259,40 @@
       gap: 14px;
     }
 
-    /* התמונה בצד — פתוחה, רכה וללא מסגרת */
+    /* התמונה בצד — חמה, רכה וללא מסגרת, מתמזגת באור טבעי עם הרקע */
     .hero-media {
       position: relative;
       align-self: stretch;
       display: flex;
       align-items: flex-end;
       justify-content: center;
-      margin-left: -28px;
+      margin-left: -24px;
+    }
+
+    .hero-media::before {
+      content: "";
+      position: absolute;
+      inset: 10% 8% 4% 8%;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(242, 211, 186, 0.52) 0%, transparent 72%);
+      pointer-events: none;
+      z-index: 0;
     }
 
     .hero-photo {
+      position: relative;
+      z-index: 1;
       width: 100%;
       max-width: 470px;
-      height: 560px;
+      height: 580px;
       object-fit: cover;
       object-position: center 12%;
       display: block;
-      /* מיזוג רך של שולי התמונה עם הרקע — ללא קווי מסגרת חדים */
-      -webkit-mask-image: linear-gradient(to left, transparent 0%, rgba(0, 0, 0, 0.92) 16%, #000 32%, #000 94%, transparent 100%);
-      mask-image: linear-gradient(to left, transparent 0%, rgba(0, 0, 0, 0.92) 16%, #000 32%, #000 94%, transparent 100%);
+      /* חימום עדין ביותר של האור בתמונה כדי שתישתלב ברכות ברקע השמנת החם */
+      filter: sepia(0.08) saturate(1.03) brightness(1.02) contrast(0.98);
+      /* מיזוג רך מכל הצדדים — בלי מסגרת ובלי שוליים אפורים קרים */
+      -webkit-mask-image: radial-gradient(ellipse 72% 84% at 50% 48%, #000 54%, rgba(0, 0, 0, 0.72) 74%, transparent 98%);
+      mask-image: radial-gradient(ellipse 72% 84% at 50% 48%, #000 54%, rgba(0, 0, 0, 0.72) 74%, transparent 98%);
     }
 
     .hero-photo-fallback {
@@ -268,9 +301,9 @@
       justify-content: center;
       width: 100%;
       min-height: 360px;
-      font-family: 'Rubik', sans-serif;
+      font-family: 'Noto Serif Hebrew', serif;
       font-size: 54px;
-      color: var(--sage);
+      color: var(--clay);
       opacity: 0.45;
     }
 
@@ -278,22 +311,37 @@
       display: flex;
     }
 
-    /* ===== כפתורים עדינים ===== */
+    /* גל הפרדה עדין ורך מתחת לפתיחה */
+    .wave-divider {
+      display: block;
+      width: 100%;
+      height: 44px;
+      margin-top: -1px;
+      background: linear-gradient(125deg, #FBF4EB 0%, #F7EDE2 52%, #FCF7F1 100%);
+    }
+
+    .wave-divider svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* ===== כפתורים חמים ורכים ===== */
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 9px;
-      min-height: 48px;
-      padding: 11px 24px;
+      min-height: 50px;
+      padding: 12px 26px;
       border-radius: 999px;
-      font-family: 'Heebo', sans-serif;
-      font-size: 16px;
+      font-family: 'Assistant', sans-serif;
+      font-size: 16.5px;
       font-weight: 500;
       text-decoration: none;
       cursor: pointer;
       border: 1px solid transparent;
-      transition: background-color 0.22s ease, border-color 0.22s ease, color 0.22s ease, transform 0.15s ease;
+      transition: background 0.24s ease, border-color 0.24s ease, color 0.24s ease, transform 0.16s ease, box-shadow 0.24s ease;
     }
 
     .btn:active {
@@ -301,23 +349,25 @@
     }
 
     .btn-primary {
-      background-color: var(--sage);
-      color: #FFFFFF;
+      background: linear-gradient(135deg, #B57B64 0%, #9E634D 100%);
+      color: #FFFDF9;
+      box-shadow: 0 10px 26px rgba(169, 110, 88, 0.24);
     }
 
     .btn-primary:hover {
-      background-color: var(--sage-hover);
+      background: linear-gradient(135deg, #A46B54 0%, #8C543F 100%);
+      box-shadow: 0 14px 30px rgba(169, 110, 88, 0.32);
     }
 
     .btn-soft {
-      background-color: rgba(255, 255, 255, 0.78);
-      color: var(--sage);
-      border-color: rgba(77, 104, 93, 0.24);
+      background-color: rgba(255, 253, 249, 0.85);
+      color: var(--clay-deep);
+      border-color: rgba(169, 110, 88, 0.28);
     }
 
     .btn-soft:hover {
-      background-color: #FFFFFF;
-      border-color: var(--sage);
+      background-color: #FFFDF9;
+      border-color: var(--clay);
     }
 
     .btn-icon {
@@ -328,106 +378,133 @@
 
     /* ===== מקטעים ===== */
     .section {
-      padding: 76px 0;
+      padding: 78px 0;
+      position: relative;
     }
 
-    .section-linen {
-      background-color: var(--bg-linen);
+    .section-almond {
+      background:
+        radial-gradient(circle at 12% 18%, rgba(242, 219, 198, 0.45) 0%, transparent 44%),
+        linear-gradient(180deg, #F6EDE2 0%, #F3E8DB 100%);
       border-top: 1px solid var(--hairline);
       border-bottom: 1px solid var(--hairline);
     }
 
     .section-header {
-      max-width: 680px;
-      margin-bottom: 42px;
+      max-width: 720px;
+      margin-bottom: 44px;
     }
 
     .section-eyebrow {
-      font-size: 14px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14.5px;
       font-weight: 500;
-      color: var(--sand);
-      letter-spacing: 0.5px;
-      margin-bottom: 6px;
+      color: var(--clay);
+      letter-spacing: 0.4px;
+      margin-bottom: 8px;
+    }
+
+    .section-eyebrow::before {
+      content: "";
+      width: 18px;
+      height: 1.5px;
+      background: var(--honey);
+      display: inline-block;
     }
 
     h2 {
-      font-family: 'Rubik', sans-serif;
-      font-size: 30px;
+      font-family: 'Noto Serif Hebrew', serif;
+      font-size: 33px;
       font-weight: 400;
-      line-height: 1.3;
+      line-height: 1.32;
       color: var(--text-primary);
       margin-bottom: 14px;
     }
 
     .section-lead {
-      font-size: 17.5px;
+      font-size: 18px;
       font-weight: 300;
       color: var(--text-secondary);
-      line-height: 1.8;
+      line-height: 1.85;
     }
 
-    /* ===== תחומי הטיפול — עיצוב חם ואנושי ===== */
+    .section-motto {
+      font-family: 'Noto Serif Hebrew', serif;
+      font-size: 20.5px;
+      font-weight: 400;
+      color: var(--clay-deep);
+      margin-top: 20px;
+      padding: 16px 22px;
+      border-right: 3px solid var(--honey);
+      background: linear-gradient(90deg, rgba(247, 234, 224, 0.25) 0%, rgba(247, 234, 224, 0.72) 100%);
+      border-radius: 14px 4px 4px 14px;
+      line-height: 1.65;
+    }
+
+    /* ===== תחומי הטיפול — חם, רך ואנושי ===== */
     .topics-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 24px;
-      margin-bottom: 40px;
+      margin-bottom: 42px;
     }
 
     .topic-card {
-      background: linear-gradient(155deg, #FDFBF7 0%, #F7F0E7 100%);
-      border-radius: 22px 8px 22px 22px;
-      padding: 30px 32px;
-      border: 1px solid rgba(180, 149, 114, 0.22);
-      border-right: 3.5px solid rgba(180, 149, 114, 0.65);
-      box-shadow: 0 10px 28px rgba(84, 66, 46, 0.045);
-      transition: transform 0.24s ease, box-shadow 0.24s ease;
+      background: linear-gradient(155deg, #FFFDF9 0%, #FAF1E6 100%);
+      border-radius: 26px 10px 26px 26px;
+      padding: 32px 34px;
+      border: 1px solid rgba(198, 158, 122, 0.26);
+      border-right: 3.5px solid rgba(198, 158, 122, 0.75);
+      box-shadow: var(--shadow-warm);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
       text-align: right;
     }
 
     .topic-card:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 16px 36px rgba(84, 66, 46, 0.075);
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-hover);
     }
 
     .topic-card h3 {
-      font-family: 'Rubik', sans-serif;
-      font-size: 24px;
+      font-family: 'Noto Serif Hebrew', serif;
+      font-size: 23px;
       font-weight: 400;
-      color: var(--sage);
-      margin-bottom: 8px;
-      line-height: 1.3;
+      color: var(--clay-deep);
+      margin-bottom: 9px;
+      line-height: 1.35;
     }
 
     .topic-feeling {
-      font-family: 'Rubik', sans-serif;
-      font-size: 17.5px;
-      font-weight: 400;
-      color: #8A7158;
+      font-family: 'Noto Serif Hebrew', serif;
+      font-size: 16.5px;
+      font-weight: 300;
+      color: var(--olive);
       margin-bottom: 12px;
-      line-height: 1.55;
+      line-height: 1.6;
     }
 
     .topic-card p.topic-body {
       font-size: 16.5px;
       font-weight: 300;
       color: var(--text-secondary);
-      line-height: 1.78;
+      line-height: 1.8;
     }
 
     /* למי הטיפול מתאים */
     .audience-band {
-      background: linear-gradient(135deg, #F5EFE6 0%, #EFF3EE 100%);
-      border: 1px solid rgba(180, 149, 114, 0.2);
-      border-radius: 22px;
-      padding: 34px 36px;
+      background: linear-gradient(135deg, #F7EDE2 0%, #EFE5D9 100%);
+      border: 1px solid rgba(198, 158, 122, 0.28);
+      border-radius: var(--radius-xl);
+      padding: 36px 38px;
     }
 
     .audience-heading {
-      font-family: 'Rubik', sans-serif;
+      font-family: 'Noto Serif Hebrew', serif;
       font-size: 23px;
       font-weight: 400;
-      color: var(--sage);
+      color: var(--clay-deep);
       margin-bottom: 20px;
     }
 
@@ -438,33 +515,33 @@
     }
 
     .audience-item h4 {
-      font-size: 17px;
+      font-size: 18px;
       font-weight: 600;
       color: var(--text-primary);
       margin-bottom: 6px;
     }
 
     .audience-item p {
-      font-size: 15.5px;
+      font-size: 16.5px;
       font-weight: 300;
       color: var(--text-secondary);
-      line-height: 1.68;
+      line-height: 1.72;
     }
 
-    /* ===== קצת עליי והגישה ===== */
+    /* ===== מי אני? ===== */
     .about-grid {
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
+      grid-template-columns: 1.12fr 0.88fr;
       gap: 48px;
       align-items: start;
     }
 
     .about-text p {
-      font-size: 17.5px;
+      font-size: 18px;
       font-weight: 300;
       color: var(--text-secondary);
       margin-bottom: 18px;
-      line-height: 1.85;
+      line-height: 1.88;
     }
 
     .about-text strong {
@@ -473,45 +550,48 @@
     }
 
     .quote-card {
-      background: var(--surface-white);
-      border-radius: var(--radius-lg);
-      padding: 32px 30px;
-      box-shadow: var(--shadow-gentle);
+      background: var(--bg-card);
+      border-radius: var(--radius-xl);
+      padding: 34px 32px;
+      border: 1px solid rgba(198, 158, 122, 0.24);
+      box-shadow: var(--shadow-warm);
       position: relative;
     }
 
     .quote-mark {
-      font-family: 'Rubik', sans-serif;
-      font-size: 46px;
+      font-family: 'Noto Serif Hebrew', serif;
+      font-size: 48px;
       line-height: 0.7;
-      color: var(--sand);
-      opacity: 0.55;
+      color: var(--honey);
+      opacity: 0.65;
       margin-bottom: 14px;
       display: block;
     }
 
     .quote-card blockquote {
-      font-family: 'Rubik', sans-serif;
-      font-size: 20.5px;
+      font-family: 'Noto Serif Hebrew', serif;
+      font-size: 19.5px;
       font-weight: 400;
-      line-height: 1.65;
+      line-height: 1.7;
       color: var(--text-primary);
-      margin-bottom: 22px;
+      margin-bottom: 24px;
     }
 
     .pillars-list {
       list-style: none;
       border-top: 1px solid var(--hairline);
-      padding-top: 18px;
+      padding-top: 20px;
       display: grid;
-      gap: 10px;
+      gap: 12px;
     }
 
     .pillars-list li {
-      font-size: 15.5px;
+      font-size: 16px;
+      font-weight: 300;
       color: var(--text-secondary);
       padding-right: 18px;
       position: relative;
+      line-height: 1.65;
     }
 
     .pillars-list li::before {
@@ -519,18 +599,18 @@
       position: absolute;
       right: 0;
       top: 11px;
-      width: 6px;
-      height: 6px;
+      width: 6.5px;
+      height: 6.5px;
       border-radius: 50%;
-      background-color: var(--sand);
+      background-color: var(--honey);
     }
 
     .pillars-list strong {
-      color: var(--sage);
+      color: var(--clay-deep);
       font-weight: 600;
     }
 
-    /* ===== איך מתקיימים המפגשים ===== */
+    /* ===== אופן המפגשים ===== */
     .format-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -541,19 +621,19 @@
       display: flex;
       align-items: flex-start;
       gap: 18px;
-      background: var(--surface-white);
-      border-radius: var(--radius-lg);
-      padding: 28px 30px;
-      box-shadow: var(--shadow-gentle);
-      border: 1px solid rgba(77, 104, 93, 0.07);
+      background: linear-gradient(155deg, #FFFDF9 0%, #FAF2E8 100%);
+      border-radius: var(--radius-xl);
+      padding: 30px 32px;
+      border: 1px solid rgba(198, 158, 122, 0.24);
+      box-shadow: var(--shadow-warm);
     }
 
     .format-icon {
-      width: 44px;
-      height: 44px;
+      width: 46px;
+      height: 46px;
       border-radius: 50%;
-      background: var(--bg-linen);
-      color: var(--sage);
+      background: var(--clay-soft);
+      color: var(--clay-deep);
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -566,18 +646,18 @@
     }
 
     .format-card h3 {
-      font-family: 'Rubik', sans-serif;
-      font-size: 21px;
+      font-family: 'Noto Serif Hebrew', serif;
+      font-size: 20.5px;
       font-weight: 400;
       color: var(--text-primary);
       margin-bottom: 6px;
     }
 
     .format-card p {
-      font-size: 16px;
+      font-size: 16.5px;
       font-weight: 300;
       color: var(--text-secondary);
-      line-height: 1.7;
+      line-height: 1.72;
     }
 
     /* ===== יצירת קשר ===== */
@@ -589,11 +669,11 @@
     }
 
     .contact-intro p {
-      font-size: 17px;
+      font-size: 17.5px;
       font-weight: 300;
       color: var(--text-secondary);
       margin-bottom: 26px;
-      line-height: 1.8;
+      line-height: 1.85;
     }
 
     .contact-methods {
@@ -606,24 +686,25 @@
       display: flex;
       align-items: center;
       gap: 14px;
-      padding: 14px 18px;
+      padding: 15px 18px;
       border-radius: var(--radius-md);
-      background: rgba(255, 255, 255, 0.85);
-      border: 1px solid rgba(77, 104, 93, 0.1);
+      background: rgba(255, 253, 249, 0.88);
+      border: 1px solid rgba(198, 158, 122, 0.28);
       text-decoration: none;
       color: var(--text-primary);
-      transition: background-color 0.2s ease, border-color 0.2s ease;
+      transition: background-color 0.22s ease, border-color 0.22s ease, transform 0.16s ease;
     }
 
     .contact-item:hover {
-      background: #FFFFFF;
-      border-color: rgba(77, 104, 93, 0.35);
+      background: #FFFDF9;
+      border-color: var(--clay);
+      transform: translateY(-1px);
     }
 
     .contact-item svg {
       width: 19px;
       height: 19px;
-      color: var(--sage);
+      color: var(--clay);
       flex-shrink: 0;
     }
 
@@ -631,26 +712,27 @@
       direction: ltr;
       unicode-bidi: embed;
       font-weight: 500;
-      color: var(--sage);
+      color: var(--clay-deep);
       font-size: 16.5px;
     }
 
     .contact-tag {
       margin-right: auto;
-      font-size: 14px;
+      font-size: 14.5px;
       color: var(--text-muted);
     }
 
     /* טופס השארת פרטים */
     .lead-form {
-      background: var(--surface-white);
-      border-radius: var(--radius-lg);
-      padding: 32px 34px;
-      box-shadow: var(--shadow-gentle);
+      background: var(--bg-card);
+      border-radius: var(--radius-xl);
+      padding: 34px 36px;
+      border: 1px solid rgba(198, 158, 122, 0.24);
+      box-shadow: var(--shadow-warm);
     }
 
     .form-title {
-      font-family: 'Rubik', sans-serif;
+      font-family: 'Noto Serif Hebrew', serif;
       font-size: 22px;
       font-weight: 400;
       color: var(--text-primary);
@@ -658,7 +740,7 @@
     }
 
     .form-sub {
-      font-size: 15px;
+      font-size: 15.5px;
       font-weight: 300;
       color: var(--text-muted);
       margin-bottom: 22px;
@@ -676,7 +758,7 @@
 
     .form-field label {
       display: block;
-      font-size: 14.5px;
+      font-size: 15px;
       font-weight: 500;
       color: var(--text-secondary);
       margin-bottom: 6px;
@@ -686,13 +768,13 @@
     .form-field select,
     .form-field textarea {
       width: 100%;
-      font-family: 'Heebo', sans-serif;
-      font-size: 16px;
+      font-family: 'Assistant', sans-serif;
+      font-size: 16.5px;
       color: var(--text-primary);
-      background: var(--bg-ivory);
-      border: 1px solid rgba(77, 104, 93, 0.18);
-      border-radius: 12px;
-      padding: 11px 14px;
+      background: var(--bg-cream);
+      border: 1px solid rgba(198, 158, 122, 0.34);
+      border-radius: 14px;
+      padding: 12px 15px;
       outline: none;
       transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
     }
@@ -700,25 +782,25 @@
     .form-field input:focus,
     .form-field select:focus,
     .form-field textarea:focus {
-      border-color: var(--sage);
-      background: #FFFFFF;
-      box-shadow: 0 0 0 3px rgba(77, 104, 93, 0.1);
+      border-color: var(--clay);
+      background: #FFFDF9;
+      box-shadow: 0 0 0 3px rgba(169, 110, 88, 0.13);
     }
 
     .form-field textarea {
       resize: vertical;
-      min-height: 82px;
+      min-height: 84px;
     }
 
     .form-submit {
       width: 100%;
-      margin-top: 4px;
+      margin-top: 6px;
     }
 
     .form-note {
       margin-top: 12px;
       text-align: center;
-      font-size: 13.5px;
+      font-size: 14px;
       color: var(--text-muted);
     }
 
@@ -726,10 +808,10 @@
       display: none;
       margin-top: 14px;
       padding: 12px 16px;
-      border-radius: 12px;
-      background: var(--bg-mist);
-      color: var(--sage);
-      font-size: 15px;
+      border-radius: 14px;
+      background: var(--bg-blush);
+      color: var(--clay-deep);
+      font-size: 15.5px;
       text-align: center;
     }
 
@@ -739,11 +821,11 @@
 
     /* ===== כותרת תחתונה ===== */
     .site-footer {
-      padding: 28px 0;
+      padding: 30px 0;
       text-align: center;
-      font-size: 14.5px;
+      font-size: 15px;
       color: var(--text-muted);
-      background: var(--bg-ivory);
+      background: var(--bg-cream);
     }
 
     /* ===== סרגל מובייל ===== */
@@ -758,7 +840,9 @@
       }
 
       .hero-section {
-        background: linear-gradient(180deg, #DBD8DF 0%, #E7E4E8 42%, #FBF9F6 70%);
+        background:
+          radial-gradient(circle at 50% 16%, rgba(244, 214, 192, 0.5) 0%, transparent 56%),
+          linear-gradient(180deg, #F6EAE0 0%, #FAF1E7 44%, #FCF7F1 76%);
       }
 
       .hero-grid {
@@ -767,35 +851,22 @@
         gap: 0;
       }
 
-      /* במובייל התמונה מופיעה פתוחה ורכה בחלק העליון, ללא מסגרת */
       .hero-media {
         order: -1;
-        margin: 0 -28px;
+        margin: 8px -20px 0;
       }
 
       .hero-photo {
-        max-width: 100%;
+        max-width: 420px;
         height: 390px;
         object-position: center 14%;
-        -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 76%, transparent 100%);
-        mask-image: linear-gradient(to bottom, #000 0%, #000 76%, transparent 100%);
+        -webkit-mask-image: radial-gradient(ellipse 76% 84% at 50% 44%, #000 54%, rgba(0, 0, 0, 0.72) 74%, transparent 98%);
+        mask-image: radial-gradient(ellipse 76% 84% at 50% 44%, #000 54%, rgba(0, 0, 0, 0.72) 74%, transparent 98%);
       }
 
       .hero-content {
-        padding: 18px 0 48px;
+        padding: 10px 0 48px;
         text-align: right;
-      }
-
-      .hero-subtitle,
-      .hero-lead {
-        margin-left: 0;
-        margin-right: 0;
-      }
-
-      .hero-list {
-        justify-content: flex-start;
-        margin-left: 0;
-        margin-right: 0;
       }
 
       .hero-actions {
@@ -803,19 +874,19 @@
       }
 
       h1 {
-        font-size: 42px;
+        font-size: 38px;
       }
 
       .hero-subtitle {
-        font-size: 19px;
+        font-size: 18px;
       }
 
       .section {
-        padding: 54px 0;
+        padding: 56px 0;
       }
 
       h2 {
-        font-size: 29px;
+        font-size: 27px;
       }
 
       .topics-grid,
@@ -827,26 +898,26 @@
         grid-template-columns: 1fr;
       }
 
+      .topic-card {
+        padding: 26px 24px;
+      }
+
       .audience-band {
-        padding: 26px 22px;
+        padding: 28px 24px;
       }
 
       .lead-form {
-        padding: 24px 20px;
+        padding: 26px 22px;
       }
     }
 
     @media (max-width: 640px) {
       body {
-        padding-bottom: 76px;
+        padding-bottom: 78px;
       }
 
       .container {
         padding: 0 20px;
-      }
-
-      .hero-media {
-        margin: 0 -20px;
       }
 
       .header-cta {
@@ -862,11 +933,11 @@
         right: 0;
         z-index: 100;
         padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
-        background: rgba(251, 249, 246, 0.96);
+        background: rgba(252, 247, 241, 0.96);
         backdrop-filter: blur(12px);
         -webkit-backdrop-filter: blur(12px);
         border-top: 1px solid var(--hairline);
-        box-shadow: 0 -6px 20px rgba(43, 48, 45, 0.06);
+        box-shadow: 0 -6px 22px rgba(120, 82, 58, 0.08);
       }
 
       .mobile-sticky-bar .btn {
@@ -901,8 +972,17 @@
   </header>
 
   <main>
-    <!-- ===== פתיחה — התמונה בצד, ללא מסגרת ===== -->
+    <!-- ===== פתיחה — חמה, רכה ועם התמונה בצד ללא מסגרת ===== -->
     <section class="hero-section" aria-label="היכרות">
+      <!-- עיטור ענף בוטני דק ועדין ברקע -->
+      <svg class="hero-botanical" viewBox="0 0 220 220" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" aria-hidden="true">
+        <path d="M196 18 C155 58, 128 106, 98 192" />
+        <path d="M168 48 C142 36, 120 42, 114 58 C134 62, 152 58, 168 48 Z" />
+        <path d="M148 78 C172 72, 192 80, 194 96 C174 96, 158 90, 148 78 Z" />
+        <path d="M132 108 C104 98, 82 106, 78 124 C100 126, 118 120, 132 108 Z" />
+        <path d="M118 140 C142 134, 162 142, 166 158 C144 158, 128 152, 118 140 Z" />
+      </svg>
+
       <div class="container hero-grid">
         <div class="hero-content">
           <span class="hero-eyebrow">קריית אונו ואונליין מכל הארץ</span>
@@ -952,6 +1032,12 @@
         </div>
       </div>
     </section>
+
+    <div class="wave-divider" aria-hidden="true">
+      <svg viewBox="0 0 1440 54" preserveAspectRatio="none">
+        <path d="M0,18 C360,54 1080,0 1440,32 L1440,54 L0,54 Z" fill="#FCF7F1" />
+      </svg>
+    </div>
 
     <!-- ===== תחומי הטיפול ולמי הוא מתאים ===== -->
     <section class="section" id="topics" aria-labelledby="topics-heading">
@@ -1020,7 +1106,7 @@
     </section>
 
     <!-- ===== מי אני? והערך המוסף ===== -->
-    <section class="section section-linen" id="about" aria-labelledby="about-heading">
+    <section class="section section-almond" id="about" aria-labelledby="about-heading">
       <div class="container about-grid">
         <div class="about-text">
           <p class="section-eyebrow">רקע מקצועי וגישה טיפולית</p>
@@ -1090,7 +1176,7 @@
     </section>
 
     <!-- ===== יצירת קשר ===== -->
-    <section class="section section-linen" id="contact" aria-labelledby="contact-heading">
+    <section class="section section-almond" id="contact" aria-labelledby="contact-heading">
       <div class="container contact-grid">
         <div class="contact-intro">
           <p class="section-eyebrow">יצירת קשר</p>
