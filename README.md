@@ -2,9 +2,8 @@
 
 דף הנחיתה הרשמי של הקליניקה לטיפול CBT (קריית אונו ואונליין מכל הארץ).
 
-## כתובת האתר (GitHub Pages)
-לאחר הפעלת GitHub Pages בהגדרות הריפוזיטורי (`Settings -> Pages -> Branch: main -> / (root)`), האתר יהיה זמין בכתובת:
-https://revitalmedina-oss.github.io/revital-medina-cbt-treatment/
+## כתובת האתר החי (Vercel)
+https://revital-medina-cbt-treatment.vercel.app/
 
 ## הוספת תמונת פרופיל
 כדי להציג תמונה אישית בראש הדף במקום המונוגרמה:
