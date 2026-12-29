@@ -168,9 +168,9 @@
 
     .hero-photo {
       width: 100%;
-      height: clamp(420px, 44vw, 560px);
+      height: clamp(460px, 46vw, 600px);
       object-fit: cover;
-      object-position: center 14%;
+      object-position: center 12%;
       display: block;
     }
 
@@ -190,15 +190,18 @@
       display: flex;
     }
 
-    /* הגל הכחול-כהה האייקוני שמחבר בין התמונה לגוף האתר */
+    /* הגל הכחול-כהה צמוד לחלוטין לתחתית התמונה ללא שום רווח במרכז או בצדדים */
     .hero-navy-wave {
-      position: relative;
+      position: absolute;
+      bottom: -1px;
+      left: 0;
+      right: 0;
       z-index: 5;
       width: 100%;
-      height: 78px;
-      margin-top: -46px;
+      height: 74px;
       display: block;
       line-height: 0;
+      pointer-events: none;
     }
 
     .hero-navy-wave svg {
@@ -855,13 +858,12 @@
 
       .hero-photo {
         width: 100%;
-        height: 420px;
-        object-position: center 14%;
+        height: 440px;
+        object-position: center 12%;
       }
 
       .hero-navy-wave {
-        height: 54px;
-        margin-top: -32px;
+        height: 50px;
       }
 
       h1 {
