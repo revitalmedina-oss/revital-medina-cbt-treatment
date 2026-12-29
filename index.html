@@ -11,7 +11,7 @@
   <meta property="og:url" content="https://revital-medina-cbt-treatment.vercel.app/" />
   <meta property="og:title" content="רויטל מדינה | מטפלת קוגניטיבית-התנהגותית (CBT)" />
   <meta property="og:description" content="אחות מוסמכת (R.N, M.A), מומחית קלינית בגריאטריה (GNP), בעלת 35 שנות ניסיון מקצועי. טיפול CBT בחרדה, פוביות שונות, דיכאון והפרעה בשינה — בקריית אונו ואונליין." />
-  <meta property="og:image" content="https://revital-medina-cbt-treatment.vercel.app/portrait.jpg" />
+  <meta property="og:image" content="https://revital-medina-cbt-treatment.vercel.app/portrait.jpg?v=2" />
   <meta property="og:locale" content="he_IL" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%231C2B3E'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FAF8F2' font-family='sans-serif' font-weight='500' font-size='24'%3E%D7%A8.%D7%9E%3C/text%3E%3C/svg%3E" />
 
@@ -169,8 +169,8 @@
       object-fit: cover;
       object-position: center 10%;
       display: block;
-      /* חימום עדין ומיזוג רך של שולי התמונה ברקע החול הבהיר — ללא מסגרת */
-      filter: sepia(0.08) saturate(1.03) brightness(1.02) contrast(0.99);
+      /* מיזוג רך של שולי התמונה ברקע החול הבהיר — ללא מסגרת, עם צבע כחול-כהה נאמן למקור */
+      filter: brightness(1.02) contrast(1.01);
       -webkit-mask-image: radial-gradient(ellipse 68% 82% at 50% 46%, #000 50%, rgba(0, 0, 0, 0.74) 70%, transparent 96%);
       mask-image: radial-gradient(ellipse 68% 82% at 50% 46%, #000 50%, rgba(0, 0, 0, 0.74) 70%, transparent 96%);
     }
@@ -973,7 +973,7 @@
         <img
           id="portraitImg"
           class="hero-photo"
-          src="portrait.jpg"
+          src="portrait.jpg?v=2"
           alt="רויטל מדינה - מטפלת CBT"
           loading="eager"
           fetchpriority="high"
