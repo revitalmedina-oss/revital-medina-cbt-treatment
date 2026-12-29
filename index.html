@@ -631,17 +631,20 @@
 
     /* ===== יצירת קשר ===== */
     .contact-grid {
-      display: grid;
-      grid-template-columns: 0.92fr 1.08fr;
-      gap: 40px;
-      align-items: start;
+      max-width: 600px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .contact-intro .section-eyebrow {
+      justify-content: center;
     }
 
     .contact-intro p {
       font-size: 17px;
       font-weight: 300;
       color: var(--text-secondary);
-      margin-bottom: 24px;
+      margin-bottom: 28px;
       line-height: 1.82;
     }
 
@@ -649,6 +652,8 @@
       display: flex;
       flex-direction: column;
       gap: 12px;
+      max-width: 480px;
+      margin: 0 auto;
     }
 
     .contact-item {
@@ -1221,48 +1226,6 @@
             </a>
           </div>
         </div>
-
-        <form class="lead-form" id="whatsappLeadForm" novalidate>
-          <p class="form-title">השארת פרטים לחזרה</p>
-          <p class="form-sub">מלאו פרטים קצרים — והפנייה תיפתח מוכנה לשליחה ישירה בוואטסאפ.</p>
-
-          <div class="form-row">
-            <div class="form-field">
-              <label for="leadName">שם מלא *</label>
-              <input id="leadName" name="name" type="text" required placeholder="שם מלא" autocomplete="name" />
-            </div>
-
-            <div class="form-field">
-              <label for="leadPhone">מספר טלפון *</label>
-              <input id="leadPhone" name="phone" type="tel" dir="ltr" style="text-align: right;" required placeholder="050-0000000" autocomplete="tel" />
-            </div>
-          </div>
-
-          <div class="form-field">
-            <label for="leadFor">עבור מי הפנייה?</label>
-            <select id="leadFor" name="forWhom">
-              <option value="עבורי">עבורי</option>
-              <option value="עבור הורה / בן משפחה בגיל השלישי">עבור הורה / בן משפחה בגיל השלישי</option>
-              <option value="עבור בן/בת זוג או קרוב משפחה">עבור בן/בת זוג או קרוב משפחה</option>
-            </select>
-          </div>
-
-          <div class="form-field">
-            <label for="leadNote">כמה מילים על הפנייה (לא חובה)</label>
-            <textarea id="leadNote" name="note" placeholder="למשל: חרדה, קשיי שינה, התמודדות עם משבר או העדפה לזום/קריית אונו"></textarea>
-          </div>
-
-          <button type="submit" class="btn btn-primary form-submit">
-            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <line x1="22" y1="2" x2="11" y2="13"/>
-              <polygon points="22 2 15 22 11 13 2 9 22 2"/>
-            </svg>
-            <span>שליחת פרטים בוואטסאפ</span>
-          </button>
-
-          <p class="form-note">כל פנייה נשמרת בסודיות ובדיסקרטיות מלאה.</p>
-          <div id="formFeedback" class="form-feedback" role="status" aria-live="polite"></div>
-        </form>
       </div>
     </section>
   </main>
@@ -1333,50 +1296,6 @@
       if (img.complete && img.naturalWidth === 0) {
         img.dispatchEvent(new Event('error'));
       }
-    })();
-
-    // שליחת פרטי הטופס ישירות לוואטסאפ
-    (function initLeadForm() {
-      const form = document.getElementById('whatsappLeadForm');
-      const feedback = document.getElementById('formFeedback');
-      const whatsappNumber = '972547722623';
-
-      form.addEventListener('submit', function (event) {
-        event.preventDefault();
-
-        const name = document.getElementById('leadName').value.trim();
-        const phone = document.getElementById('leadPhone').value.trim();
-        const forWhom = document.getElementById('leadFor').value;
-        const note = document.getElementById('leadNote').value.trim();
-
-        if (!name || !phone) {
-          feedback.textContent = 'נא למלא שם מלא ומספר טלפון כדי שאוכל לחזור אליכם.';
-          feedback.classList.add('is-visible');
-          if (!name) {
-            document.getElementById('leadName').focus();
-          } else {
-            document.getElementById('leadPhone').focus();
-          }
-          return;
-        }
-
-        const lines = [
-          'היי רויטל, אשמח לשמוע פרטים על טיפול CBT.',
-          'שם: ' + name,
-          'טלפון: ' + phone,
-          'עבור מי הפנייה: ' + forWhom
-        ];
-
-        if (note) {
-          lines.push('פרטים נוספים: ' + note);
-        }
-
-        const url = 'https://wa.me/' + whatsappNumber + '?text=' + encodeURIComponent(lines.join('\n'));
-        window.open(url, '_blank', 'noopener,noreferrer');
-
-        feedback.textContent = 'חלון הוואטסאפ נפתח עם הפרטים שלך — נותר רק ללחוץ על שליחה.';
-        feedback.classList.add('is-visible');
-      });
     })();
   </script>
 </body>
